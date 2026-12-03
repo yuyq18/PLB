@@ -37,6 +37,7 @@ authors:
     given-names: Shaoping
     affiliation: "Tsinghua University, Beijing, China"
 version: "1.0.0"
+doi: "10.5281/zenodo.24775628"
 date-released: "2026-12-03"
 license: Apache-2.0
 repository-code: "https://github.com/yuyq18/PLB"

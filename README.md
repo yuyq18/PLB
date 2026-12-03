@@ -2,6 +2,8 @@
 
 This repository provides the official implementation for our KDD'27 paper, **Prefix-decoupled Loss Balancing for Item Fairness in Generative Recommendation**.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24775628.svg)](https://doi.org/10.5281/zenodo.24775628)
+
 ## Setup
 
 Use Python 3.12 and a CUDA GPU. Experiments use PyTorch 2.7.1 and Transformers 4.51.0.
@@ -58,7 +60,7 @@ python -m unittest discover -s tests -v
 
 ## Citation
 
-Please cite our KDD'27 paper and this software release when using PLB. See [CITATION.cff](CITATION.cff) for the authors and citation metadata.
+Please cite our KDD'27 paper and the [PLB v1.0.0 software release](https://doi.org/10.5281/zenodo.24775628) when using PLB. See [CITATION.cff](CITATION.cff) for the authors and citation metadata.
 
 ## License
 
