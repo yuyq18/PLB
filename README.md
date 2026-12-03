@@ -56,6 +56,10 @@ Run the tests with:
 python -m unittest discover -s tests -v
 ```
 
+## Citation
+
+Please cite our KDD'27 paper and this software release when using PLB. See [CITATION.cff](CITATION.cff) for the authors and citation metadata.
+
 ## License
 
 The code is licensed under [Apache 2.0](LICENSE). Third-party datasets remain subject to their respective terms.

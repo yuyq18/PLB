@@ -1,0 +1,48 @@
+cff-version: "1.2.0"
+type: software
+message: "If you use PLB, please cite this software release and our KDD'27 paper."
+title: "PLB: Prefix-decoupled Loss Balancing for Item Fairness in Generative Recommendation"
+abstract: >-
+  Official implementation of Prefix-decoupled Loss Balancing for Item Fairness
+  in Generative Recommendation (KDD 2027). Includes T5 and Llama backbones,
+  fixed best configurations, and processed inputs for Office, Beauty, and Grocery.
+  All six main configurations have been verified against the paper's results.
+  Processed Yelp data are not redistributed.
+authors:
+  - family-names: Wang
+    given-names: Yifan
+    affiliation: "Tsinghua University, Beijing, China"
+  - family-names: Yu
+    given-names: Yuanqing
+    affiliation: "Tsinghua University, Beijing, China"
+  - family-names: Zhang
+    given-names: Min
+    affiliation: "Tsinghua University, Beijing, China"
+  - family-names: Chen
+    given-names: Xiaokai
+    affiliation: "Kuaishou, Beijing, China"
+  - family-names: Lin
+    given-names: Xiao
+    affiliation: "Kuaishou, Beijing, China"
+  - family-names: Liu
+    given-names: Xialong
+    affiliation: "Kuaishou, China"
+  - family-names: Jiang
+    given-names: Peng
+    affiliation: "Kuaishou, Beijing, China"
+  - family-names: Liu
+    given-names: Yiqun
+    affiliation: "Tsinghua University, Beijing, China"
+  - family-names: Ma
+    given-names: Shaoping
+    affiliation: "Tsinghua University, Beijing, China"
+version: "1.0.0"
+date-released: "2026-12-03"
+license: Apache-2.0
+repository-code: "https://github.com/yuyq18/PLB"
+url: "https://github.com/yuyq18/PLB"
+keywords:
+  - generative recommendation
+  - item fairness
+  - semantic identifiers
+  - distributionally robust optimization
