@@ -1,0 +1,5 @@
+torch==2.7.1
+transformers==4.51.0
+accelerate==1.8.1
+numpy==2.3.3
+tqdm==4.67.0

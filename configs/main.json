@@ -1,0 +1,72 @@
+{
+  "training": {
+    "seed": 42,
+    "epochs": 200,
+    "batch_size": 128,
+    "gradient_accumulation_steps": 8,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.01,
+    "lr_scheduler_type": "cosine",
+    "max_history": 20,
+    "early_stopping_patience": 20
+  },
+  "evaluation": {
+    "num_beams": 20,
+    "batch_size": 128,
+    "cutoffs": [
+      10,
+      20
+    ]
+  },
+  "datasets": {
+    "Office": {
+      "llama": {
+        "eta_dro": 0.001,
+        "erm_alpha": 0.9,
+        "adaptive_bias_scale": 50.0
+      },
+      "t5": {
+        "eta_dro": 0.01,
+        "erm_alpha": 0.9,
+        "adaptive_bias_scale": 10.0
+      }
+    },
+    "Beauty": {
+      "llama": {
+        "eta_dro": 0.1,
+        "erm_alpha": 0.9,
+        "adaptive_bias_scale": 10.0
+      },
+      "t5": {
+        "eta_dro": 0.0001,
+        "erm_alpha": 0.9,
+        "adaptive_bias_scale": 0.1
+      }
+    },
+    "Grocery": {
+      "llama": {
+        "eta_dro": 0.1,
+        "erm_alpha": 0.9,
+        "adaptive_bias_scale": 10.0
+      },
+      "t5": {
+        "eta_dro": 0.1,
+        "erm_alpha": 0.9,
+        "adaptive_bias_scale": 1.0
+      }
+    },
+    "Yelp": {
+      "t5": {
+        "eta_dro": 0.1,
+        "erm_alpha": 0.95,
+        "adaptive_bias_scale": 1.0
+      },
+      "llama": {
+        "eta_dro": 0.1,
+        "erm_alpha": 0.9,
+        "adaptive_bias_scale": 10.0
+      }
+    }
+  }
+}
